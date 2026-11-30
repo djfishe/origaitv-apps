@@ -109,7 +109,7 @@ I didn't draw these. Each one is its owner's own logo, taken from a collection t
 
 Where a logo is one colour, or too dark to see on a dark TV, I put it on a rounded square so it reads on any theme. The three streaming apps' icons are drawn the way a phone shows an app: the logo in white, large, on a full square in the service's colour. The square has no rounded corners of its own, since home rounds them to match the look you picked. I made those from the logo files above, not from the services' own app icons. The [selfh.st icons](https://github.com/selfhst/icons) are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Simple Icons](https://github.com/simple-icons/simple-icons) under [CC0](https://creativecommons.org/publicdomain/zero/1.0/), and Moonlight's under [GPL-3.0](https://github.com/moonlight-stream/moonlight-qt/blob/v6.2.0/LICENSE). The logos themselves are still their owners' trademarks (see below).
 
-## Whose names these are
+## Trademarks
 
 Disney+, Netflix, Prime Video, HBO Max, YouTube, Steam, Xbox, GeForce NOW, Minecraft, Battle.net and the other names here are trademarks of their owners. I only name them, and show their logos, to say which services and games the apps work with. The apps aren't made or endorsed by any of them.
 
