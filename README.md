@@ -1,6 +1,6 @@
 # origaitv-apps
 
-The apps that come with [OrigaiTV](https://github.com/radomird/origaitv-os), the world's first open-source agentic TV OS. Powered by [Omarchy](https://omarchy.org).
+The apps that come with [OrigaiTV](https://github.com/djfishe/origaitv-os), the world's first open-source agentic TV OS. Powered by [Omarchy](https://omarchy.org).
 
 If you run OrigaiTV, this is where the apps in _Apps_ on your TV come from. If you write code, it's also the place to see how an OrigaiTV app is put together.
 
@@ -66,7 +66,7 @@ test/run
 That's what CI runs on a pull request:
 
 - the basic checks every OrigaiTV repo has: no em dashes, no secrets, no streaming service named outside its own app's folder, and clean shell scripts
-- type checks against the app rules in [origaitv-os](https://github.com/radomird/origaitv-os)
+- type checks against the app rules in [origaitv-os](https://github.com/djfishe/origaitv-os)
 - each app against its test data (replies recorded from its real server, or pages made by hand), in a real Chromium with no network
 - a real install, from a test list signed with a throwaway key
 - a check that every app you changed has a newer version in its manifest
@@ -115,7 +115,7 @@ Disney+, Netflix, Prime Video, HBO Max, YouTube, Steam, Xbox, GeForce NOW, Minec
 
 ## Something's broken?
 
-A streaming service changes its pages now and then, and an app here can stop finding its way around them. When that happens the tile still opens the service's site. [Tell me](https://github.com/radomird/origaitv-apps/issues/new/choose) which app and what you pressed, and I'll fix it. For a security problem, please [tell me privately](https://github.com/radomird/origaitv-apps/security/advisories/new) first.
+A streaming service changes its pages now and then, and an app here can stop finding its way around them. When that happens the tile still opens the service's site. [Tell me](https://github.com/djfishe/origaitv-apps/issues/new/choose) which app and what you pressed, and I'll fix it. For a security problem, please [tell me privately](https://github.com/djfishe/origaitv-apps/security/advisories/new) first.
 
 ## License
 

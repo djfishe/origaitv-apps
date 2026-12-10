@@ -4,7 +4,7 @@ Found a security problem in OrigaiTV? Please tell me privately first, so I can f
 
 ## How to report it
 
-Open this repo's [Security tab](https://github.com/radomird/origaitv-apps/security) and press **Report a vulnerability**. Or go [straight to the form](https://github.com/radomird/origaitv-apps/security/advisories/new). Only you and I see what you write there.
+Open this repo's [Security tab](https://github.com/djfishe/origaitv-apps/security) and press **Report a vulnerability**. Or go [straight to the form](https://github.com/djfishe/origaitv-apps/security/advisories/new). Only you and I see what you write there.
 
 Please don't open a public issue for it.
 
@@ -25,7 +25,7 @@ Fixes go into the next release and into edge. I don't patch older releases, so t
 
 ## What's in this repo
 
-These are the apps that come with OrigaiTV, and the signed list your box installs them from. An app that does more than it says, or a way to get something onto that list that shouldn't be there, belongs here. OrigaiTV itself is in [origaitv-os](https://github.com/radomird/origaitv-os), the USB stick installer is in [origaitv-iso](https://github.com/radomird/origaitv-iso), and the packages your box updates from are in [origaitv-pkgs](https://github.com/radomird/origaitv-pkgs).
+These are the apps that come with OrigaiTV, and the signed list your box installs them from. An app that does more than it says, or a way to get something onto that list that shouldn't be there, belongs here. OrigaiTV itself is in [origaitv-os](https://github.com/djfishe/origaitv-os), the USB stick installer is in [origaitv-iso](https://github.com/djfishe/origaitv-iso), and the packages your box updates from are in [origaitv-pkgs](https://github.com/djfishe/origaitv-pkgs).
 
 Not sure which repo a problem belongs to? Report it here. I'll move it.
 
@@ -37,4 +37,4 @@ A problem in Omarchy itself goes to Omarchy, at [security@omarchy.org](mailto:se
 
 ## Not a security problem?
 
-[Open an issue](https://github.com/radomird/origaitv-apps/issues/new/choose).
+[Open an issue](https://github.com/djfishe/origaitv-apps/issues/new/choose).
